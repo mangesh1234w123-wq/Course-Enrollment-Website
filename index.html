@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Course Enrollment System</h1>
+
+<div class="container">
+
+    <!-- Register -->
+    <div class="box">
+        <h2>Register</h2>
+        <input type="text" id="regUser" placeholder="Username">
+        <input type="password" id="regPass" placeholder="Password">
+        <button onclick="register()">Register</button>
+    </div>
+
+    <!-- Login -->
+    <div class="box">
+        <h2>Login</h2>
+        <input type="text" id="loginUser" placeholder="Username">
+        <input type="password" id="loginPass" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+</div>
+
+<div class="container hidden" id="studentPanel">
+    <h2>Available Courses</h2>
+    <ul id="courseList"></ul>
+
+    <h2>My Courses</h2>
+    <ul id="myCourses"></ul>
+</div>
+
+<div class="container hidden" id="adminPanel">
+    <h2>Admin Panel</h2>
+    <input type="text" id="courseName" placeholder="Course Name">
+    <input type="text" id="courseDuration" placeholder="Duration">
+    <input type="text" id="courseFee" placeholder="Fee">
+    <button onclick="addCourse()">Add Course</button>
+
+    <ul id="adminCourses"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
